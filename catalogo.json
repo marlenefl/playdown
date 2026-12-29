@@ -43,6 +43,27 @@
       "arquivo": "apks/Projeto-Ponto.apk.b64",
       "url": "https://raw.githubusercontent.com/marlenefl/playdown/main/apks/Projeto-Ponto.apk.b64",
       "comentariosIssue": 2
+    },
+    {
+      "id": "projeto-menos",
+      "nome": "Projeto-",
+      "criador": "Marlene",
+      "tipo": "app",
+      "plataforma": "celular",
+      "versao": "0.1.0",
+      "versionCode": 1,
+      "pacote": "com.marlene.projetomenos",
+      "tamanhoBytes": 95089,
+      "sha256": "c2ce825e92bacb25ad782a00826a90f735181fd7a8afed400c55e4ed5d0fb02a",
+      "descricao": "Marque os aplicativos que você não quer que apaguem. Ao tentar desinstalar um app marcado, o Projeto- pede a senha que você criou dentro dele (um PIN de 4 a 6 números, que aparece visível enquanto você digita) antes de apagar. Abrir o Projeto- não pede senha, e trocar a senha também não pede a senha antiga: é só digitar a nova. Para perceber a tentativa de apagar, precisa ligar a acessibilidade dele nas Configurações. Funciona 24 horas e volta sozinho se reiniciar o celular. O próprio Projeto- também pede senha para apagar. Atenção: quem desligar a acessibilidade nas Configurações consegue apagar sem a senha — é uma proteção do dia a dia, não uma trava absoluta.",
+      "idade": "Livre",
+      "icone": {
+        "emoji": "🛡️",
+        "cor": "#15803d"
+      },
+      "arquivo": "apks/Projeto-Menos.apk.b64",
+      "url": "https://raw.githubusercontent.com/marlenefl/playdown/main/apks/Projeto-Menos.apk.b64",
+      "comentariosIssue": 3
     }
   ]
 }
