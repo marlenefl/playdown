@@ -1,1 +1,27 @@
-{"loja": "PlayDown", "versaoCatalogo": 2, "itens": []}
+{
+  "loja": "PlayDown",
+  "versaoCatalogo": 2,
+  "itens": [
+    {
+      "id": "projeto",
+      "nome": "Projeto",
+      "criador": "Marlene",
+      "tipo": "app",
+      "plataforma": "celular",
+      "versao": "0.1.1",
+      "versionCode": 2,
+      "pacote": "com.marlene.projeto",
+      "tamanhoBytes": 95015,
+      "sha256": "fded2c105e16d2062b8e499e5773b7c4e20d43a760055059af0c358b05bd39d0",
+      "descricao": "Marque os aplicativos que você não quer no celular. Se um app marcado for baixado de novo ou aparecer no celular, o Projeto apaga. Funciona 24 horas e volta sozinho se reiniciar o celular. Para apagar sozinho, precisa do Shizuku ativado e autorizado; sem o Shizuku, ele avisa e abre a tela de desinstalar. Nunca apaga aplicativos do sistema.",
+      "idade": "Livre",
+      "icone": {
+        "emoji": "🛡️",
+        "cor": "#9b1c1c"
+      },
+      "arquivo": "apks/Projeto.apk.b64",
+      "url": "https://raw.githubusercontent.com/marlenefl/playdown/main/apks/Projeto.apk.b64",
+      "comentariosIssue": 1
+    }
+  ]
+}
