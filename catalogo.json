@@ -64,6 +64,27 @@
       "arquivo": "apks/Projeto-Menos.apk.b64",
       "url": "https://raw.githubusercontent.com/marlenefl/playdown/main/apks/Projeto-Menos.apk.b64",
       "comentariosIssue": 3
+    },
+    {
+      "id": "largura-igual",
+      "nome": "Largura=",
+      "criador": "Marlene",
+      "tipo": "app",
+      "plataforma": "celular",
+      "versao": "0.1.0",
+      "versionCode": 1,
+      "pacote": "com.marlene.larguraigual",
+      "tamanhoBytes": 107759,
+      "sha256": "986824c0c114ac478c84b4780dc91dd09c274507026c754ee0864d6a44632856",
+      "descricao": "Escolha uma largura de tela e marque um aplicativo. O widget do Largura= na tela de início muda a largura primeiro e depois entra no aplicativo marcado já no tamanho escolhido. Para sair, o botãozinho flutuante volta a largura normal primeiro e depois sai. Largura maior cabe mais coisa e tudo fica menor; largura menor deixa tudo maior. Precisa do Shizuku ativado e autorizado para mudar a largura, e do botãozinho flutuante permitido para a saída na ordem certa. Se sair pelo botão de início do celular, a largura volta logo em seguida.",
+      "idade": "Livre",
+      "icone": {
+        "emoji": "↔️",
+        "cor": "#6d28d9"
+      },
+      "arquivo": "apks/Largura-Igual.apk.b64",
+      "url": "https://raw.githubusercontent.com/marlenefl/playdown/main/apks/Largura-Igual.apk.b64",
+      "comentariosIssue": 4
     }
   ]
 }
